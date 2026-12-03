@@ -1,0 +1,3 @@
+```text
+Product mockup of a luxury rigid gift box with a separate lift-off lid, matte black with a soft-touch texture. The logo from @[Image 1](image_1) is embossed in gold foil, centered on the front face and on the lid. The logo reads "MAISON" in small, widely spaced sans-serif capitals above "MELAMMU" in large serif capitals; reproduce it exactly as in the reference: same shape, lettering and spelling. The box is closed, seen from a high front three-quarter angle, so the logo on the front and the logo on the lid are both clearly visible. Plain light grey studio background, soft cool key light, gentle shadow under the box. Photorealistic high-end product photography, sharp focus. No other text, no ribbon, no other objects.
+```
